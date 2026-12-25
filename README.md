@@ -1,13 +1,13 @@
-<h1 align="center">Hi, I'm Dora Liao 👋</h1>
+<h1 align="center">Hi, I'm Dora Liao </h1>
 
 <p align="center">
 Biomedical Engineering @ Boston University · Boston, MA
 </p>
 
 <p align="center">
-<a href="https://www.linkedin.com/in/doraliao"><img src="https://img.shields.io/badge/LinkedIn-2563EB?style=flat&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:dliao@bu.edu"><img src="https://img.shields.io/badge/Email-dliao%40bu.edu-0D9488?style=flat&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/dora-liao"><img src="https://img.shields.io/badge/GitHub-dora--liao-7C3AED?style=flat&logo=github&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/doraliao"><img src="https://img.shields.io/badge/LinkedIn-Connect-93C5FD?style=for-the-badge&logo=linkedin&logoColor=1E293B&labelColor=BFDBFE" /></a>
+<a href="mailto:dliao@bu.edu"><img src="https://img.shields.io/badge/Email-dliao%40bu.edu-5EEAD4?style=for-the-badge&logo=gmail&logoColor=1E293B&labelColor=99F6E4" /></a>
+<a href="https://github.com/dora-liao"><img src="https://img.shields.io/badge/GitHub-dora--liao-C4B5FD?style=for-the-badge&logo=github&logoColor=1E293B&labelColor=DDD6FE" /></a>
 </p>
 
 ---
@@ -49,26 +49,21 @@ Break Through Tech AI Studio x Accenture · Python, scikit-learn
 
 Models predicting coronary heart disease from CDC BRFSS 2022 data (445K+ records, 5-6% positive class). Compared logistic regression, KNN, random forest, and gradient boosting with class weighting, evaluated with PR-AUC, F1, and ROC-AUC under 5-fold cross-validation.
 
-### 🧪 Molecular Biology Web App
-Hack4Impact · React, Supabase
-
-An instructional web app that turns wet-lab protocols into structured learning modules. Built as part of the Impact Team (1 of 6 selected from 20+), which builds software for nonprofit partners.
-
 ---
 
 ## 🛠️ Skills
 
 **Programming & Data**
 
-![Python](https://img.shields.io/badge/Python-2563EB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0D9488?style=flat&logo=postgresql&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-7C3AED?style=flat&logo=mathworks&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-2563EB?style=flat&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D9488?style=flat&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-7C3AED?style=flat&logo=react&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-2563EB?style=flat&logo=supabase&logoColor=white)
-![Git](https://img.shields.io/badge/Git-0D9488?style=flat&logo=git&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-7C3AED?style=flat&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-93C5FD?style=flat&logo=python&logoColor=1E293B)
+![SQL](https://img.shields.io/badge/SQL-5EEAD4?style=flat&logo=postgresql&logoColor=1E293B)
+![MATLAB](https://img.shields.io/badge/MATLAB-C4B5FD?style=flat&logo=mathworks&logoColor=1E293B)
+![JavaScript](https://img.shields.io/badge/JavaScript-93C5FD?style=flat&logo=javascript&logoColor=1E293B)
+![TypeScript](https://img.shields.io/badge/TypeScript-5EEAD4?style=flat&logo=typescript&logoColor=1E293B)
+![React](https://img.shields.io/badge/React-C4B5FD?style=flat&logo=react&logoColor=1E293B)
+![Supabase](https://img.shields.io/badge/Supabase-93C5FD?style=flat&logo=supabase&logoColor=1E293B)
+![Git](https://img.shields.io/badge/Git-5EEAD4?style=flat&logo=git&logoColor=1E293B)
+![Jupyter](https://img.shields.io/badge/Jupyter-C4B5FD?style=flat&logo=jupyter&logoColor=1E293B)
 
 pandas, NumPy, scikit-learn, matplotlib · image processing · Microsoft 365, VBA, Power Query · supervised classification, class-imbalance methods
 
